@@ -70,8 +70,8 @@
       <div class="kicker">WaitChat</div>
       <h1 class="ru">Документы</h1>
       <h1 class="en">Legal</h1>
-      <p class="meta ru">Диваков А. Л. · Минск, Беларусь · 16+ · редакция 5 · 10 ноября 2026</p>
-      <p class="meta en">A. L. Divakov · Minsk, Belarus · 16+ · edition 5 · 10 November 2026</p>
+      <p class="meta ru">Диваков А. Л. · Минск, Беларусь · 16+ · редакция 6 · 18 декабря 2026</p>
+      <p class="meta en">A. L. Divakov · Minsk, Belarus · 16+ · edition 6 · 18 December 2026</p>
     </header>
 
     <div class="bar">
@@ -85,7 +85,7 @@
     <section id="privacy">
       <div class="ru">
         <h2>Политика конфиденциальности</h2>
-        <p>Эта политика объясняет, какие персональные данные обрабатывает приложение WaitChat, зачем, на каком основании, кому они передаются и какие у вас права. Редакция 5 от 10 ноября 2026.</p>
+        <p>Эта политика объясняет, какие персональные данные обрабатывает приложение WaitChat, зачем, на каком основании, кому они передаются и какие у вас права. Редакция 6 от 18 декабря 2026.</p>
 
         <h3>Оператор</h3>
         <p>Оператор персональных данных — <strong>Диваков Андрей Леонидович</strong>, физическое лицо, Республика Беларусь, г. Минск. Он разрабатывает приложение самостоятельно, без команды и юридического лица; в документах он также называется «Администрация WaitChat».</p>
@@ -109,12 +109,13 @@
           <li>технический идентификатор устройства (deviceId) для активности и обслуживания аккаунта (хранится в закрытой части профиля, другим пользователям недоступен);</li>
           <li>время последней активности (lastActiveAt);</li>
           <li>код добавления в контакты (код можно сменить; старый код резервируется примерно на 30 дней, затем освобождается);</li>
-          <li>ник, статус и знак зодиака, если вы их указали, — их видят ваши контакты, участники общих вайб-зон и (если вы включили видимость) пользователи поиска собеседника;</li>
+          <li>ник и статус, если вы их указали, — их видят ваши контакты, участники общих вайб-зон и (если вы включили видимость) пользователи поиска собеседника;</li>
           <li>список контактов, чёрный список и отметки о прочтении (собеседник видит, что сообщение прочитано);</li>
           <li>сообщения, фото, видео, открытки, рисунки (условие «Нарисуй»), заметки, реакции-смайлики и связанные условия открытия (в т.ч. прогресс выполнения условий);</li>
-          <li>данные вайб-зон и поиска собеседника (см. ниже);</li>
+          <li>данные вайб-зон, поиска собеседника и «Анонимок» (см. ниже);</li>
+          <li>списки контактов «Мои» и «Взаимки»; код контакта доступен только для контактов из раздела «Мои» — во «Взаимках» код контакта скрыт, там доступны только «Анонимки»;</li>
           <li>токен push-уведомлений (FCM), если уведомления разрешены на устройстве;</li>
-          <li>геолокация — только если вы сами ставите или открываете условие с картой или условие «Скорость» (скорость считается на устройстве, координаты не сохраняются);</li>
+          <li>точная геолокация — только пока приложение открыто на экране и только если вы сами используете условие с картой, условие «Скорость», автоматическую тему или функцию «Добавить рядом» (см. «Геолокация и карты»); координаты в фоне не собираются;</li>
           <li>на устройстве: язык, тема, обои, локальные настройки, факт принятия этой политики и ваш выбор по персонализированной рекламе;</li>
           <li>служебные счётчики ограничений (число поисков, запросов на переписку, смен кода и просьб открыть сообщение за сутки) — для защиты от злоупотреблений;</li>
           <li>жалобы и блокировки (см. «Жалобы и модерация»);</li>
@@ -132,14 +133,27 @@
         <h3>Условие «Нарисуй»</h3>
         <p>Рисунок распознаётся моделью прямо на устройстве, без облачных сервисов. Рисунок (набор штрихов, до 4 КБ) отправляется на сервер, только когда вы угадали слово или просите отправителя открыть сообщение. В личном чате рисунок видят оба собеседника. Он хранится, пока существует сообщение. При отказе отправителя рисунок из просьбы удаляется. В вайб-зоне рисунок видит только автор сообщения. Он удаляется, когда вы выходите из зоны или вас удаляют из неё, а также при удалении сообщения, зоны или аккаунта. Отправителю приходит уведомление с текстом, без изображения. Чтобы ограничить злоупотребления, мы считаем число просьб (не больше 20 в сутки). Счётчик попыток хранится на устройстве и удаляется через 30 дней.</p>
 
+        <h3>Условие «Найди»</h3>
+        <p>Для условия «Найди» приложение получает доступ к камере и распознаёт предметы в кадре прямо на устройстве. Кадры камеры обрабатываются только на телефоне: они не сохраняются и не отправляются на сервер. Распознавание выполняет модель EfficientDet-Lite0 (лицензия Apache 2.0), обученная на наборе данных COCO 2017 © COCO Consortium, Creative Commons Attribution 4.0 (CC BY 4.0). Модель работает локально, данные ей не передаются.</p>
+
         <h3>Вайб-зоны (групповые чаты)</h3>
         <p>Вайб-зона — групповой чат, в который входят по коду или заявке. В зоне хранятся: название, обои, код, список участников, модераторов и участников без права писать, заявки на вступление, сообщения и файлы. Участники зоны видят ваш ник, статус и ваши сообщения в зоне. Владелец и модераторы могут принимать заявки, ограничивать и удалять участников и сообщения.</p>
-        <p>Участники зоны могут открыть вашу карточку (ник, статус, знак зодиака, роль в зоне, без кода добавления) и отправить вам запрос на переписку. Запросы — и из зоны, и из поиска — хранятся до 7 дней.</p>
+        <p>Участники зоны могут открыть вашу карточку (ник, статус, роль в зоне, без кода добавления) и отправить вам запрос на переписку. Запросы — и из зоны, и из поиска — хранятся до 7 дней.</p>
         <p>В зоне можно создавать опросы «вайб-чек». Голос хранится вместе с вашим UID. В анонимном опросе другие участники не видят, кто как голосовал. В открытом опросе после показа итогов видно, кто за что голосовал. Если вы выходите из зоны или удаляете аккаунт, ваши голоса в незавершённых опросах удаляются. В завершённых опросах они остаются, пока существует зона, чтобы итоги не менялись.</p>
         <p>Если удалить зону, удаляются её сообщения, файлы, заявки и код. Если владелец удаляет аккаунт, зона переходит модератору, который остаётся её участником; если такого модератора нет, зона удаляется полностью — со всеми сообщениями, файлами, заявками и кодом.</p>
 
         <h3>Поиск собеседника (по желанию)</h3>
-        <p>Поиск выключен по умолчанию. Если вы сами включаете «Меня можно найти», мы сохраняем указанные вами пол и кого вы ищете, а также время активности. Ваши ник, статус и знак зодиака могут быть показаны случайным пользователям вместе с запросом на переписку. Запросы действуют до 7 дней и удаляются после истечения срока. Выключив видимость, вы сразу исчезаете из поиска. Заблокированные и неактивные (без активности больше 3 дней) пользователи в поиск не попадают.</p>
+        <p>Поиск выключен по умолчанию. Раздел «Найти собеседника» (анкета и поиск) предназначен для пользователей от 18 лет. Если вы сами включаете «Меня можно найти», мы сохраняем данные вашей анкеты: пол, кого вы ищете, возраст (от 18 лет), город, статус, а также время активности. По желанию вы можете добавить в анкету фото. При поиске можно задать фильтры по возрасту и городу.</p>
+        <p>Другие пользователи видят в карточке поиска ваш ник, статус, возраст, город и фото (если оно загружено и не скрыто). Ваш возраст и город также копируются в контакты, которые появились из поиска или из вайб-зоны, и показываются в списке «Взаимки».</p>
+        <p><strong>Фото анкеты.</strong> Фото хранится в Firebase Storage, а сведения о нём — в Firebase Firestore. Чужое фото из анкеты видно <strong>только</strong> в карточке поиска собеседника и во входящем запросе на переписку, который пришёл <strong>из поиска</strong>: по нажатию на аватарку в таком запросе открываются фото и анкета (ник, пол, возраст, город, статус). Фото не показывается во «Взаимках», в «Моих», в карточке контакта, в запросах из вайб-зоны, при выборе участников зоны и в функции «Добавить рядом».</p>
+        <p>Вы можете удалить фото в любой момент кнопкой «Убрать» в настройках поиска; фото также удаляется при удалении аккаунта. На фото анкеты можно пожаловаться из карточки поиска или из запроса из поиска. Жалобы видит только оператор; после рассмотрения он может удалить фото. Если на фото пожаловались 3 разных пользователя, оно автоматически скрывается на 14 дней, а его файлы удаляются. Пользователь, который пожаловался, больше не видит этого человека в поиске.</p>
+        <p>Запросы действуют до 7 дней и удаляются после истечения срока. Выключив видимость, вы сразу исчезаете из поиска. Заблокированные и неактивные (без активности больше 3 дней) пользователи в поиск не попадают.</p>
+
+        <h3>«Анонимки»</h3>
+        <p>У каждого аккаунта (кроме гостя) есть своя комната «Анонимок» с кодом. Войти в комнату можно по коду или из карточки контакта в приложении. Отправить анонимный вопрос можно только внутри приложения: веб-ссылки для отправки нет. Гость может только читать ленту комнаты.</p>
+        <p>На сервере хранятся текст анонимного вопроса и ответа, время с точностью до минуты и реакции. Идентификатор (UID) автора вопроса хранится на сервере в служебных записях, которые недоступны другим пользователям. Он нужен для ограничений (не больше 3 неотвеченных вопросов в одной комнате и не больше 30 вопросов в сутки), для жалоб и блокировок. Хозяину комнаты UID и другие данные автора <strong>не показываются</strong>. Ответы хозяина видят все, кто знает код комнаты.</p>
+        <p>Вопросы перед публикацией проверяет автоматический серверный фильтр нецензурной лексики. Хозяин комнаты может пропустить или удалить вопрос, пожаловаться на него и заблокировать его автора в своей комнате. Срок хранения вопросов и ответов не ограничен: они хранятся, пока их не удалит хозяин комнаты или пока не будет удалён аккаунт.</p>
+        <p>При удалении аккаунта ваша комната «Анонимок» удаляется целиком, а ваши вопросы в чужих комнатах обезличиваются: связь вопроса с вашим аккаунтом удаляется.</p>
 
         <h3>Аналитика</h3>
         <p>Отдельной аналитики Firebase и сервиса отчётов о сбоях (например, Crashlytics) в приложении нет. Статистику показов рекламы собирает AppMetrica в составе рекламного SDK Яндекса (см. ниже).</p>
@@ -151,7 +165,6 @@
         <h3>Микрофон, датчики и вибрация</h3>
         <ul>
           <li><strong>Условие «Торт»</strong> — приложение слушает микрофон только пока открыт торт, чтобы измерить громкость (задуть свечи). Звук обрабатывается на устройстве, не сохраняется и никуда не отправляется. Для замера громкости система может создать временный файл на устройстве, он сразу удаляется.</li>
-          <li><strong>Условие «Перекричать»</strong> — микрофон работает, только пока вы создаёте или открываете условие. В сообщении сохраняется только уровень громкости и длительность, звук не сохраняется и не отправляется. Для замера громкости система может создать временный файл на устройстве, он сразу удаляется.</li>
           <li><strong>Условие «Голос»</strong> — используется системное распознавание речи Android (обычно сервис Google). Звук обрабатывает этот системный сервис по своим правилам; приложение получает только распознанный текст.</li>
           <li><strong>Акселерометр, магнитометр, заряд батареи</strong> (условия «Встряска», «Наклон», «Лабиринт», компас в «Гео», «Заряд») — данные обрабатываются только на устройстве и никуда не отправляются; в сообщении хранится только заданный отправителем порог.</li>
           <li><strong>Вибрация</strong> используется для отклика интерфейса.</li>
@@ -159,10 +172,12 @@
         <p>Перед системным запросом разрешения приложение объясняет, зачем нужен микрофон.</p>
 
         <h3>Геолокация и карты</h3>
-        <p>Геолокация запрашивается только когда вы сами создаёте или открываете условие с картой (или нажимаете «Моё место») или условие «Скорость». Для «Скорости» скорость считается на устройстве, в сообщении хранится только заданное значение в км/ч, координаты не сохраняются. Координаты условия сохраняются в сообщении. Для показа карты и поиска мест координаты и поисковые запросы отправляются сторонним сервисам: Google Maps Static API (Google), серверам тайлов OpenStreetMap и геокодеру Nominatim (OpenStreetMap Foundation), а при нажатии «открыть в картах» — в приложение Google Карты. Постоянное слежение не ведётся, фоновая геолокация не используется.</p>
+        <p>Точная геолокация используется только во время активного использования приложения — пока нужный экран открыт. Фоновое отслеживание местоположения не ведётся. Геолокация нужна, когда вы сами создаёте или открываете условие с картой (или нажимаете «Моё место»), используете условие «Скорость», когда приложение один раз определяет автоматическую тему по времени рассвета и заката, и в функции «Добавить рядом».</p>
+        <p>Для «Скорости» скорость считается на устройстве, в сообщении хранится только заданное значение в км/ч, координаты не сохраняются. Координаты условия с картой сохраняются в сообщении. Карта в приложении показывается по тайлам OpenStreetMap, а поиск мест и определение адреса выполняются геокодером Nominatim (OpenStreetMap Foundation): для этого на серверы OpenStreetMap отправляются координаты видимой области карты и поисковые запросы. Эти сервисы могут получать IP-адрес устройства по своим правилам.</p>
+        <p><strong>«Добавить рядом».</strong> Когда вы открываете этот экран, приложение отправляет на сервер ваши точные координаты. Сервер округляет их примерно до 11 метров и использует только для поиска человека, который находится рядом и тоже открыл этот экран. Координаты автоматически удаляются в течение минуты (раньше — когда пара найдена). Другие пользователи и само приложение не могут прочитать эти записи. Другому человеку показывается только ваш ник — без фото и без места.</p>
 
         <h3>Жалобы и модерация</h3>
-        <p>Вы можете пожаловаться на сообщение, пользователя, вайб-зону или участника зоны (меню сообщения → «Пожаловаться», меню чата или зоны). В жалобе сохраняются: ваш UID, UID пользователя, на которого жалоба, идентификаторы чата, зоны и сообщения, копия текста сообщения или ссылка на фото или видео, причина, время, версия приложения, тип сообщения и название зоны. Жалобы видит только оператор. Собеседник не узнаёт, кто пожаловался. Жалобы хранятся не дольше 12 месяцев.</p>
+        <p>Вы можете пожаловаться на сообщение, пользователя, вайб-зону, участника зоны, фото анкеты поиска собеседника (из карточки поиска или из запроса из поиска) или анонимный вопрос в «Анонимках» (меню вопроса у хозяина комнаты). В жалобе сохраняются: ваш UID, UID пользователя, на которого жалоба, идентификаторы чата, зоны и сообщения, копия текста сообщения или ссылка на фото или видео, причина, время, версия приложения, тип сообщения и название зоны. В жалобе на фото анкеты сохраняется ссылка на фото, в жалобе на анонимный вопрос — текст вопроса и UID его автора (только для оператора). Жалобы видит только оператор. Собеседник не узнаёт, кто пожаловался. Жалобы хранятся не дольше 12 месяцев.</p>
         <p>Если по результатам проверки аккаунт заблокирован, сохраняется запись о блокировке (UID, причина, дата). Пока она действует, отправка сообщений и поиск собеседника недоступны. Запись хранится, пока блокировка не снята, в том числе после удаления аккаунта, чтобы предотвратить повторные нарушения.</p>
 
         <h3>Цели и правовые основания</h3>
@@ -177,11 +192,11 @@
         <h3>Получатели и трансграничная передача</h3>
         <p>Данные обрабатывают по нашему поручению или как самостоятельные операторы:</p>
         <ul>
-          <li>Google (Firebase Authentication, Firestore, Storage, Cloud Functions, Cloud Messaging; Google Maps);</li>
+          <li>Google (Firebase Authentication, Firestore, Storage, Cloud Functions, Cloud Messaging);</li>
           <li>ООО «Яндекс» и его аффилированные лица (Yandex Mobile Ads, AppMetrica);</li>
           <li>OpenStreetMap Foundation (карты, Nominatim).</li>
         </ul>
-        <p>Модель распознавания рисунков (Apache 2.0) и набор Quick, Draw! (Google, CC BY 4.0) работают локально на устройстве, данные им не передаются.</p>
+        <p>Модель распознавания рисунков (Apache 2.0) и набор Quick, Draw! (Google, CC BY 4.0) для условия «Нарисуй», а также модель EfficientDet-Lite0 (Apache 2.0) и набор COCO 2017 © COCO Consortium (CC BY 4.0) для условия «Найди» работают локально на устройстве, данные им не передаются.</p>
         <p>Серверы Google находятся в основном в США и ЕС, серверы Яндекса — в России и других странах. Не во всех этих странах обеспечивается уровень защиты персональных данных, равный уровню в стране вашего проживания. Возможные риски: иной объём прав субъекта и возможный доступ государственных органов этих стран. Нажимая «Принять», вы соглашаетесь на такую трансграничную передачу. Без неё приложение работать не может.</p>
 
         <h3>Сроки хранения</h3>
@@ -190,6 +205,9 @@
           <li>автоматическая очистка по неактивности: гость — около 10 дней без активности, зарегистрированный аккаунт — около 30 дней;</li>
           <li>открытки на сервере — до суток после открытия, неоткрытые — около 30 дней; открытая открытка в альбоме на устройстве — до удаления чата или приложения;</li>
           <li>прежний код добавления и код зоны — около 30 дней после смены;</li>
+          <li>фото анкеты поиска собеседника — пока вы не удалите его кнопкой «Убрать», пока оно не будет удалено после жалоб или пока существует аккаунт; после 3 жалоб фото скрывается на 14 дней;</li>
+          <li>вопросы и ответы «Анонимок» — без ограничения срока, пока их не удалит хозяин комнаты или пока не будет удалён аккаунт;</li>
+          <li>координаты в «Добавить рядом» — не дольше минуты;</li>
           <li>жалобы — 12 месяцев, затем удаляются автоматически; записи о блокировке — пока блокировка действует;</li>
           <li>служебная отметка об удалённом аккаунте (UID, время и статус удаления, без ника, логина и переписок) — 12 месяцев после завершения удаления, затем удаляется автоматически;</li>
           <li>технические журналы Google Cloud — до 30 дней.</li>
@@ -213,15 +231,15 @@
         <p>Доступ к данным ограничен правилами безопасности Firebase: переписки и файлы доступны только участникам. Передача идёт по защищённому соединению (HTTPS). Полной защиты в интернете не бывает, поэтому не отправляйте особо чувствительные данные.</p>
 
         <h3>Возраст</h3>
-        <p>Приложение предназначено для лиц 16 лет и старше и не предназначено для детей. Если мы узнаем, что аккаунт принадлежит лицу младше 16 лет, мы удалим его.</p>
+        <p>Приложение предназначено для лиц 16 лет и старше и не предназначено для детей. Раздел «Найти собеседника» (анкета и поиск) предназначен для пользователей от 18 лет. Если мы узнаем, что аккаунт принадлежит лицу младше 16 лет, мы удалим его.</p>
 
         <h3>Изменения политики</h3>
-        <p>При существенных изменениях приложение снова попросит принять документы. Текущая редакция — 5, от 10 ноября 2026.</p>
+        <p>При существенных изменениях приложение снова попросит принять документы. Текущая редакция — 6, от 18 декабря 2026.</p>
       </div>
 
       <div class="en">
         <h2>Privacy Policy</h2>
-        <p>This policy explains what personal data the WaitChat app processes, why, on what legal basis, who receives it, and what rights you have. Edition 5 of 10 November 2026.</p>
+        <p>This policy explains what personal data the WaitChat app processes, why, on what legal basis, who receives it, and what rights you have. Edition 6 of 18 December 2026.</p>
 
         <h3>Controller</h3>
         <p>The data controller (operator) is <strong>Andrei Leonidovich Divakov (Диваков Андрей Леонидович)</strong>, a natural person, Minsk, Republic of Belarus. He develops the app alone, with no team and no legal entity; in these documents he is also called “WaitChat Administration”.</p>
@@ -245,12 +263,13 @@
           <li>technical device identifier (deviceId) for activity and account maintenance (stored in a private part of the profile, not visible to other users);</li>
           <li>last activity time (lastActiveAt);</li>
           <li>contact add-code (you can change it; the old code is reserved for about 30 days, then released);</li>
-          <li>nickname, status, and zodiac sign, if you set them — visible to your contacts, members of shared vibe zones and (if you turn visibility on) partner-search users;</li>
+          <li>nickname and status, if you set them — visible to your contacts, members of shared vibe zones and (if you turn visibility on) partner-search users;</li>
           <li>contacts, block list, and read markers (the other person sees that a message was read);</li>
           <li>messages, photos, videos, postcards, drawings (“Draw it” condition), notes, emoji reactions, and related unlock conditions (including condition progress);</li>
-          <li>vibe zone and partner search data (see below);</li>
+          <li>vibe zone, partner search and “Anon Q&amp;A” data (see below);</li>
+          <li>contact lists “Mine” and “Mutuals”; a contact’s code is available only for contacts in “Mine” — in “Mutuals” the contact’s code is hidden, and only “Anon Q&amp;A” is available there;</li>
           <li>push notification token (FCM), if notifications are allowed on the device;</li>
-          <li>location only if you set or open a map or “Speed” condition yourself (speed is computed on the device; coordinates are not stored);</li>
+          <li>precise location only while the app is on screen and only if you use a map condition, the “Speed” condition, the automatic theme or “Add nearby” yourself (see “Location and maps”); location is not collected in the background;</li>
           <li>on-device language, theme, wallpapers, local settings, acceptance of this policy, and your personalized-ads choice;</li>
           <li>technical rate-limit counters (searches, chat requests, code changes and unlock requests per day) to prevent abuse;</li>
           <li>reports and bans (see “Reports and moderation”);</li>
@@ -268,14 +287,27 @@
         <h3>“Draw it” condition</h3>
         <p>The drawing is recognized by a model on the device itself, with no cloud services. The drawing (a set of strokes, up to 4 KB) is sent to the server only when you guess the word or ask the sender to unlock the message. In a private chat both participants see it, and it is kept as long as the message exists. If the sender declines, the drawing from the request is deleted. In a vibe zone only the message author sees the drawing. It is deleted when you leave or are removed from the zone, and when the message, the zone or the account is deleted. The sender gets a text-only notification, without the image. To prevent abuse we count requests (up to 20 a day). The try counter is kept on the device and deleted after 30 days.</p>
 
+        <h3>“Find it” condition</h3>
+        <p>For the “Find it” condition the app gets access to the camera and recognizes objects in the frame on the device itself. Camera frames are processed only on the phone: they are not stored and are not sent to the server. Recognition uses the EfficientDet-Lite0 model (Apache 2.0 license), trained on the COCO 2017 dataset © COCO Consortium, Creative Commons Attribution 4.0 (CC BY 4.0). The model runs locally; no data is sent to it.</p>
+
         <h3>Vibe zones (group chats)</h3>
         <p>A vibe zone is a group chat joined by code or request. A zone stores its name, wallpaper, code, lists of members, moderators and muted members, join requests, messages and files. Zone members see your nickname, status and your messages in the zone. The owner and moderators can accept requests, restrict and remove members and messages.</p>
-        <p>Zone members can open your card (nickname, status, zodiac sign, zone role; no add-code) and send you a chat request. Requests, from zones or search, are kept for up to 7 days.</p>
+        <p>Zone members can open your card (nickname, status, zone role; no add-code) and send you a chat request. Requests, from zones or search, are kept for up to 7 days.</p>
         <p>Zones can run “vibe check” polls. Your vote is stored with your UID. In an anonymous poll other members do not see who voted for what; in an open poll, once results are shown, they can see who voted for what. If you leave the zone or delete your account, your votes in running polls are deleted; in finished polls they stay while the zone exists, so results do not change.</p>
         <p>Deleting a zone deletes its messages, files, requests and code. If the owner deletes their account, the zone passes to a moderator who is still a member; if there is no such moderator, the zone is deleted entirely, with all its messages, files, requests and code.</p>
 
         <h3>Partner search (optional)</h3>
-        <p>Partner search is off by default. If you turn on “I can be found”, we store the gender and who-you-are-looking-for you chose, plus activity time. Your nickname, status and zodiac sign may be shown to random users together with a chat request. Requests are valid for up to 7 days and are deleted when they expire. Turning visibility off removes you from search immediately. Banned and inactive users (no activity for more than 3 days) are not shown.</p>
+        <p>Partner search is off by default. The “Find someone” section (profile and search) is intended for users aged 18 and over. If you turn on “I can be found”, we store your profile details: gender, who you are looking for, age (18 or older), city and status, plus activity time. You may optionally add a photo to your profile. Search can be filtered by age and city.</p>
+        <p>Other users see your nickname, status, age, city and photo (if uploaded and not hidden) on your search card. Your age and city are also copied to contacts that came from search or from a vibe zone and are shown in the “Mutuals” list.</p>
+        <p><strong>Profile photo.</strong> The photo is stored in Firebase Storage, and information about it in Firebase Firestore. Another person’s profile photo is visible <strong>only</strong> on the partner search card and in an incoming chat request that came <strong>from search</strong>: tapping the avatar in such a request opens the photo and the profile (nickname, gender, age, city, status). The photo is not shown in “Mutuals”, in “Mine”, on a contact card, in requests from a vibe zone, when choosing zone members, or in “Add nearby”.</p>
+        <p>You can delete the photo at any time with the “Remove” button in the search settings; the photo is also deleted when the account is deleted. A profile photo can be reported from the search card or from a request from search. Only the controller sees reports; after review the controller may delete the photo. If 3 different users report a photo, it is automatically hidden for 14 days and its files are deleted. A user who reported someone no longer sees that person in search.</p>
+        <p>Requests are valid for up to 7 days and are deleted when they expire. Turning visibility off removes you from search immediately. Banned and inactive users (no activity for more than 3 days) are not shown.</p>
+
+        <h3>“Anon Q&amp;A”</h3>
+        <p>Every account (except a guest) has its own “Anon Q&amp;A” room with a code. A room can be opened by code or from a contact card in the app. An anonymous question can be sent only inside the app: there is no web link for sending. A guest can only read the room feed.</p>
+        <p>The server stores the text of anonymous questions and answers, the time (to the minute) and reactions. The question author’s identifier (UID) is stored on the server in service records that other users cannot access. It is used for limits (no more than 3 unanswered questions in one room and no more than 30 questions a day), for reports and for blocks. The room owner is <strong>not shown</strong> the author’s UID or other details. The owner’s answers are visible to everyone who knows the room code.</p>
+        <p>Before publishing, questions are checked by an automatic server-side profanity filter. The room owner can skip or delete a question, report it, and block its author in their room. There is no fixed retention period for questions and answers: they are kept until the room owner deletes them or the account is deleted.</p>
+        <p>When an account is deleted, your own “Anon Q&amp;A” room is deleted entirely, and your questions in other people’s rooms are anonymized: the link between the question and your account is removed.</p>
 
         <h3>Analytics</h3>
         <p>The app has no Firebase Analytics and no crash-reporting service (such as Crashlytics). Ad statistics are collected by AppMetrica as part of the Yandex ad SDK (see below).</p>
@@ -287,7 +319,6 @@
         <h3>Microphone, sensors and vibration</h3>
         <ul>
           <li><strong>“Cake” condition</strong> — the app listens to the microphone only while the cake is open, to measure loudness (blowing out candles). Sound is processed on the device, is not stored, and is not sent anywhere. To measure loudness the system may create a temporary file on the device, which is deleted right away.</li>
-          <li><strong>“Outshout” condition</strong> — the microphone is on only while you create or open the condition. Only the loudness level and duration are stored in the message; audio is not kept or sent. To measure loudness the system may create a temporary file on the device, which is deleted right away.</li>
           <li><strong>“Voice” condition</strong> — uses the Android system speech recognizer (usually a Google service). Audio is processed by that system service under its own terms; the app receives only the recognized text.</li>
           <li><strong>Accelerometer, magnetometer, battery level</strong> (“Shake”, “Tilt”, “Maze”, the compass in “Geo”, “Battery”) — processed only on the device and not sent anywhere; the message stores only the threshold set by the sender.</li>
           <li><strong>Vibration</strong> is used for interface feedback.</li>
@@ -295,10 +326,12 @@
         <p>Before the system permission prompt the app explains why the microphone is needed.</p>
 
         <h3>Location and maps</h3>
-        <p>Location is requested only when you create or open a map condition yourself (or tap “My location”) or a “Speed” condition. For “Speed”, speed is computed on the device and the message stores only the target value in km/h; coordinates are not stored. The condition coordinates are stored in the message. To show the map and search places, coordinates and search queries are sent to third-party services: Google Maps Static API (Google), OpenStreetMap tile servers and the Nominatim geocoder (OpenStreetMap Foundation), and, if you tap “open in maps”, the Google Maps app. There is no continuous tracking and no background location.</p>
+        <p>Precise location is used only while you are actively using the app — while the relevant screen is open. There is no background location tracking. Location is needed when you create or open a map condition yourself (or tap “My location”), use a “Speed” condition, when the app once determines the automatic theme from sunrise and sunset times, and in “Add nearby”.</p>
+        <p>For “Speed”, speed is computed on the device and the message stores only the target value in km/h; coordinates are not stored. The coordinates of a map condition are stored in the message. The map in the app is shown with OpenStreetMap tiles, and place search and address lookup use the Nominatim geocoder (OpenStreetMap Foundation): for this, the coordinates of the visible map area and search queries are sent to OpenStreetMap servers. These services may receive the device IP address under their own terms.</p>
+        <p><strong>“Add nearby”.</strong> When you open this screen, the app sends your precise coordinates to the server. The server rounds them to about 11 meters and uses them only to find a person nearby who has also opened this screen. The coordinates are deleted automatically within a minute (earlier if a pair is found). Other users and the app itself cannot read these records. The other person sees only your nickname — no photo and no location.</p>
 
         <h3>Reports and moderation</h3>
-        <p>You can report a message, a user, a vibe zone or a zone member (message menu → “Report”, chat or zone menu). A report stores: your UID, the reported user’s UID, chat, zone and message IDs, a copy of the message text or the photo/video link, the reason, the time, the app version, the message type and the zone name. Only the controller sees reports. The other person is not told who reported them. Reports are kept for no longer than 12 months.</p>
+        <p>You can report a message, a user, a vibe zone, a zone member, a partner search profile photo (from the search card or from a request from search) or an anonymous question in “Anon Q&amp;A” (question menu of the room owner). A report stores: your UID, the reported user’s UID, chat, zone and message IDs, a copy of the message text or the photo/video link, the reason, the time, the app version, the message type and the zone name. A report on a profile photo stores the photo link; a report on an anonymous question stores the question text and its author’s UID (for the controller only). Only the controller sees reports. The other person is not told who reported them. Reports are kept for no longer than 12 months.</p>
         <p>If an account is banned after review, a ban record (UID, reason, date) is kept; while it is active, sending messages and partner search are unavailable. The record is kept until the ban is lifted, including after account deletion, to prevent repeated abuse.</p>
 
         <h3>Purposes and legal bases</h3>
@@ -313,11 +346,11 @@
         <h3>Recipients and international transfers</h3>
         <p>Data is processed on our behalf or as independent controllers by:</p>
         <ul>
-          <li>Google (Firebase Authentication, Firestore, Storage, Cloud Functions, Cloud Messaging; Google Maps);</li>
+          <li>Google (Firebase Authentication, Firestore, Storage, Cloud Functions, Cloud Messaging);</li>
           <li>Yandex LLC and its affiliates (Yandex Mobile Ads, AppMetrica);</li>
           <li>OpenStreetMap Foundation (maps, Nominatim).</li>
         </ul>
-        <p>The drawing recognition model (Apache 2.0) and the Quick, Draw! dataset (Google, CC BY 4.0) work locally on the device; no data is sent to them.</p>
+        <p>The drawing recognition model (Apache 2.0) and the Quick, Draw! dataset (Google, CC BY 4.0) for the “Draw it” condition, and the EfficientDet-Lite0 model (Apache 2.0) and the COCO 2017 dataset © COCO Consortium (CC BY 4.0) for the “Find it” condition, work locally on the device; no data is sent to them.</p>
         <p>Google servers are mainly in the USA and the EU; Yandex servers are in Russia and other countries. Not all of these countries ensure a level of data protection equal to that of your country of residence. Possible risks: a different set of data subject rights and possible access by public authorities of those countries. By tapping “Accept” you consent to such international transfer; without it the app cannot work.</p>
 
         <h3>Retention</h3>
@@ -326,6 +359,9 @@
           <li>automatic inactivity cleanup: guest — about 10 days without activity, registered account — about 30 days;</li>
           <li>postcards on the server — up to a day after opening; unopened — about 30 days; an opened postcard in the on-device album — until the chat or the app is deleted;</li>
           <li>a previous add-code or zone code — about 30 days after a change;</li>
+          <li>partner search profile photo — until you delete it with “Remove”, until it is deleted after reports, or while the account exists; after 3 reports the photo is hidden for 14 days;</li>
+          <li>“Anon Q&amp;A” questions and answers — with no fixed period, until the room owner deletes them or the account is deleted;</li>
+          <li>“Add nearby” coordinates — no longer than a minute;</li>
           <li>reports — 12 months, then deleted automatically; ban records — while the ban is active;</li>
           <li>a technical deleted-account marker (UID, time and status of deletion; no nickname, login or chats) — 12 months after deletion is completed, then deleted automatically;</li>
           <li>Google Cloud technical logs — up to 30 days.</li>
@@ -349,10 +385,10 @@
         <p>Access to data is limited by Firebase security rules: chats and files are available only to their participants. Data is sent over encrypted connections (HTTPS). No system on the internet is perfectly secure, so do not send especially sensitive data.</p>
 
         <h3>Age</h3>
-        <p>The app is intended for people aged 16 and over and is not directed at children. If we learn that an account belongs to someone under 16, we will delete it.</p>
+        <p>The app is intended for people aged 16 and over and is not directed at children. The “Find someone” section (profile and search) is intended for users aged 18 and over. If we learn that an account belongs to someone under 16, we will delete it.</p>
 
         <h3>Changes to this policy</h3>
-        <p>After significant changes the app will ask you to accept the documents again. Current edition: 5, of 10 November 2026.</p>
+        <p>After significant changes the app will ask you to accept the documents again. Current edition: 6, of 18 December 2026.</p>
       </div>
     </section>
 
@@ -365,14 +401,14 @@
         <p>Сервис предоставляет Диваков Андрей Леонидович (физическое лицо, Минск, Республика Беларусь; далее — «Администрация WaitChat»), без команды и без юридического лица. Почта: <a href="mailto:divakovandrey8@gmail.com">divakovandrey8@gmail.com</a>.</p>
 
         <h3>Возраст</h3>
-        <p>Пользоваться приложением можно с 16 лет. Если вам меньше, не создавайте аккаунт и не входите как гость.</p>
+        <p>Пользоваться приложением можно с 16 лет. Если вам меньше, не создавайте аккаунт и не входите как гость. Раздел «Найти собеседника» (анкета и поиск) предназначен для пользователей от 18 лет; указывайте в анкете свой настоящий возраст.</p>
 
         <h3>Аккаунт и гость</h3>
         <p>Вы отвечаете за сохранность логина и пароля. Не передавайте пароль другим людям. Гостевой режим удобен для быстрого старта, но неактивный гостевой аккаунт может быть удалён автоматически примерно через 10 дней. Зарегистрированный аккаунт при длительной неактивности может быть удалён примерно через 30 дней.</p>
         <p>Переход с гостя на аккаунт может стереть гостевые данные — следуйте предупреждениям в приложении.</p>
 
         <h3>Ваш контент</h3>
-        <p>Вы сами отвечаете за тексты, фото, видео, открытки, рисунки, опросы, реакции-смайлики и другие материалы, которые отправляете. Администрация WaitChat не является стороной ваших переписок и не обязана предварительно проверять сообщения.</p>
+        <p>Вы сами отвечаете за тексты, фото, видео, открытки, рисунки, опросы, реакции-смайлики, фото и данные анкеты поиска собеседника, анонимные вопросы и ответы в «Анонимках» и другие материалы, которые отправляете или публикуете. Администрация WaitChat не является стороной ваших переписок и не обязана предварительно проверять сообщения.</p>
         <p>Запрещены спам, мошенничество, угрозы, незаконные материалы и попытки сломать сервис.</p>
         <p><strong>Нулевая терпимость.</strong> Строго запрещены и приводят к немедленной блокировке аккаунта без предупреждения:</p>
         <ul>
@@ -382,14 +418,23 @@
           <li>разжигание ненависти или призывы к насилию по признаку расы, национальности, религии, пола, сексуальной ориентации, инвалидности и т. п.;</li>
           <li>пропаганда терроризма, торговля запрещёнными товарами.</li>
         </ul>
-        <p><strong>Жалобы и блокировка.</strong> В приложении можно пожаловаться на сообщение или пользователя и заблокировать собеседника. Мы рассматриваем жалобы, можем удалить контент, ограничить отправку сообщений или удалить аккаунт нарушителя. Сообщить о нарушении можно также на почту выше. Обычно мы рассматриваем жалобы в течение нескольких дней, а жалобы о CSAM и угрозах жизни — в приоритетном порядке. Если вы не согласны с блокировкой, напишите на почту: мы пересмотрим решение.</p>
+        <p><strong>Жалобы и блокировка.</strong> В приложении можно пожаловаться на сообщение, пользователя, вайб-зону, фото анкеты поиска собеседника или анонимный вопрос и заблокировать собеседника. Мы рассматриваем жалобы, можем удалить контент (в том числе фото анкеты или анонимный вопрос), ограничить отправку сообщений или удалить аккаунт нарушителя. Сообщить о нарушении можно также на почту выше. Обычно мы рассматриваем жалобы в течение нескольких дней, а жалобы о CSAM и угрозах жизни — в приоритетном порядке. Если вы не согласны с блокировкой, напишите на почту: мы пересмотрим решение.</p>
 
         <h3>Условия открытия</h3>
-        <p>Условия открытия (код, таймер, «Нарисуй» и другие) — игровая механика, а не средство защиты информации. Часть проверок выполняется на устройстве получателя, поэтому не используйте условия для защиты секретов. Если ваше слово в «Нарисуй» придумано вами, решение об открытии принимаете вы сами.</p>
+        <p>Условия открытия (код, таймер, «Нарисуй», «Найди» и другие) — игровая механика, а не средство защиты информации. Распознавание рисунка или предмета может ошибаться. Часть проверок выполняется на устройстве получателя, поэтому не используйте условия для защиты секретов. Если ваше слово в «Нарисуй» придумано вами, решение об открытии принимаете вы сами.</p>
 
         <h3>Вайб-зоны и поиск собеседника</h3>
         <p>Владелец и модераторы вайб-зоны отвечают за порядок в ней и могут удалять сообщения и участников. Правила выше действуют и в зонах; на нарушения в зоне можно пожаловаться нам. Участники зоны могут писать вам запросы на переписку; неприемлемые запросы можно заблокировать и пожаловаться. Создатель опроса выбирает, анонимный он или нет.</p>
-        <p>Поиск собеседника включается только вами. Он соединяет вас с незнакомыми людьми — будьте осторожны, не передавайте личные данные и деньги, о навязчивом поведении сообщайте жалобой и блокируйте собеседника.</p>
+        <p>Поиск собеседника включается только вами и предназначен для пользователей от 18 лет. Он соединяет вас с незнакомыми людьми — будьте осторожны, не передавайте личные данные и деньги, о навязчивом поведении сообщайте жалобой и блокируйте собеседника.</p>
+        <p><strong>Фото и анкета поиска.</strong> Загружайте только своё фото и указывайте достоверные данные о себе. Нельзя загружать фото другого человека без его согласия, фото несовершеннолетних, выдавать себя за другого человека, а также размещать фото с обнажённостью, сексуальным, оскорбительным или иным запрещённым этими условиями контентом. Если на фото пожалуются, мы можем скрыть или удалить фото (после 3 жалоб разных пользователей фото автоматически скрывается на 14 дней), а при нарушениях — ограничить или заблокировать аккаунт.</p>
+        <p><strong>Безопасность при общении.</strong> Если вы договариваетесь о встрече с человеком из поиска собеседника или из «Добавить рядом», соблюдайте осторожность: не сообщайте домашний адрес и документы, не переводите деньги, сообщите близким, куда и с кем встречаетесь, и выбирайте людное место. Не доверяйте анкете безоговорочно: мы не проверяем личность пользователей.</p>
+
+        <h3>«Анонимки»</h3>
+        <p>Анонимность в «Анонимках» защищает автора вопроса только от хозяина комнаты и других пользователей, но не освобождает от ответственности за содержание. В анонимных вопросах и ответах запрещены травля, оскорбления, преследование и угрозы, раскрытие чужих персональных данных без согласия (доксинг), спам и реклама, а также материалы 18+ и сексуальный контент. Общие правила раздела «Ваш контент», включая нулевую терпимость, действуют и здесь.</p>
+        <p>Вопросы проверяет автоматический фильтр нецензурной лексики; он может ошибаться и не заменяет модерацию. Хозяин комнаты может пропустить или удалить вопрос, пожаловаться на него нам и заблокировать его автора в своей комнате. По жалобе мы можем удалить вопрос или ответ и ограничить или заблокировать аккаунт нарушителя.</p>
+
+        <h3>«Добавить рядом»</h3>
+        <p>«Добавить рядом» работает, только когда оба человека открыли этот экран рядом друг с другом. Контакт появляется в «Моих», только если добавление подтвердили оба пользователя. От добавления можно отказаться: нажать «Не тот» или закрыть экран.</p>
 
         <h3>Сервис «как есть»</h3>
         <p>WaitChat предоставляется бесплатно, в состоянии «как есть». Мы не обещаем непрерывную работу, сохранность каждого файла и отсутствие ошибок.</p>
@@ -402,7 +447,7 @@
         <p>К этим условиям применяется право Республики Беларусь. Это не лишает потребителей из других стран (в т.ч. России и ЕС) защиты, которую дают обязательные нормы их страны. Споры мы сначала стараемся решить перепиской по почте.</p>
 
         <h3>Изменения</h3>
-        <p>Мы можем обновить эту страницу. Актуальная версия всегда на этом адресе. При существенных изменениях приложение снова попросит принять документы. Текущая редакция — 5, от 10 ноября 2026.</p>
+        <p>Мы можем обновить эту страницу. Актуальная версия всегда на этом адресе. При существенных изменениях приложение снова попросит принять документы. Текущая редакция — 6, от 18 декабря 2026.</p>
       </div>
 
       <div class="en">
@@ -413,14 +458,14 @@
         <p>The service is provided by Andrei Leonidovich Divakov (a natural person, Minsk, Republic of Belarus; “WaitChat Administration”), with no team and no legal entity. Email: <a href="mailto:divakovandrey8@gmail.com">divakovandrey8@gmail.com</a>.</p>
 
         <h3>Age</h3>
-        <p>You must be 16 or older. If you are younger, do not create an account or continue as a guest.</p>
+        <p>You must be 16 or older. If you are younger, do not create an account or continue as a guest. The “Find someone” section (profile and search) is intended for users aged 18 and over; enter your real age in your profile.</p>
 
         <h3>Account and guest</h3>
         <p>You are responsible for keeping your login and password safe. Do not share your password. Guest mode is for a quick start, but an inactive guest account may be deleted automatically after about 10 days. A registered account may be deleted after about 30 days of inactivity.</p>
         <p>Moving from guest to a registered account may wipe guest data — follow the in-app warnings.</p>
 
         <h3>Your content</h3>
-        <p>You are responsible for the texts, photos, videos, postcards, drawings, polls, emoji reactions, and other materials you send. WaitChat Administration is not a party to your conversations and is not obliged to pre-screen messages.</p>
+        <p>You are responsible for the texts, photos, videos, postcards, drawings, polls, emoji reactions, partner search profile photos and details, anonymous questions and answers in “Anon Q&amp;A”, and other materials you send or publish. WaitChat Administration is not a party to your conversations and is not obliged to pre-screen messages.</p>
         <p>Spam, fraud, threats, unlawful material, and attempts to break the service are prohibited.</p>
         <p><strong>Zero tolerance.</strong> The following are strictly prohibited and lead to an immediate ban without warning:</p>
         <ul>
@@ -430,14 +475,23 @@
           <li>hate speech or incitement to violence based on race, ethnicity, religion, gender, sexual orientation, disability, etc.;</li>
           <li>promotion of terrorism, sale of illegal goods.</li>
         </ul>
-        <p><strong>Reports and blocking.</strong> In the app you can report a message or a user and block the other person. We review reports and may remove content, restrict sending messages, or delete the violator’s account. You can also report violations by email. We usually review reports within a few days; reports about CSAM or threats to life are handled first. If you disagree with a ban, email us and we will review the decision.</p>
+        <p><strong>Reports and blocking.</strong> In the app you can report a message, a user, a vibe zone, a partner search profile photo or an anonymous question, and block the other person. We review reports and may remove content (including a profile photo or an anonymous question), restrict sending messages, or delete the violator’s account. You can also report violations by email. We usually review reports within a few days; reports about CSAM or threats to life are handled first. If you disagree with a ban, email us and we will review the decision.</p>
 
         <h3>Unlock conditions</h3>
-        <p>Unlock conditions (code, timer, “Draw it” and others) are a game mechanic, not a security measure. Some checks run on the recipient’s device, so do not use conditions to protect secrets. If you set your own word in “Draw it”, you decide yourself whether to unlock.</p>
+        <p>Unlock conditions (code, timer, “Draw it”, “Find it” and others) are a game mechanic, not a security measure. Drawing or object recognition may be wrong. Some checks run on the recipient’s device, so do not use conditions to protect secrets. If you set your own word in “Draw it”, you decide yourself whether to unlock.</p>
 
         <h3>Vibe zones and partner search</h3>
         <p>The owner and moderators of a vibe zone keep order in it and may remove messages and members. The rules above also apply in zones; you can report violations in a zone to us. Zone members can send you chat requests; block and report unwanted ones. The poll creator chooses whether a poll is anonymous.</p>
-        <p>Partner search is turned on only by you. It connects you with strangers — be careful, do not share personal data or money, report harassing behavior and block the person.</p>
+        <p>Partner search is turned on only by you and is intended for users aged 18 and over. It connects you with strangers — be careful, do not share personal data or money, report harassing behavior and block the person.</p>
+        <p><strong>Search photo and profile.</strong> Upload only your own photo and provide truthful details about yourself. You may not upload another person’s photo without their consent or photos of minors, impersonate another person, or post photos with nudity, sexual, offensive or other content prohibited by these terms. If a photo is reported, we may hide or delete it (after reports from 3 different users the photo is automatically hidden for 14 days) and, in case of violations, restrict or ban the account.</p>
+        <p><strong>Safety when meeting people.</strong> If you arrange to meet someone from partner search or “Add nearby”, be careful: do not share your home address or documents, do not send money, tell someone close to you where and with whom you are meeting, and choose a public place. Do not trust a profile unconditionally: we do not verify users’ identity.</p>
+
+        <h3>“Anon Q&amp;A”</h3>
+        <p>Anonymity in “Anon Q&amp;A” protects the question author only from the room owner and other users, but does not remove responsibility for the content. Anonymous questions and answers must not contain harassment, insults, stalking or threats, disclosure of other people’s personal data without consent (doxing), spam or advertising, or 18+ and sexual content. The general rules of “Your content”, including zero tolerance, also apply here.</p>
+        <p>Questions are checked by an automatic profanity filter; it may be wrong and does not replace moderation. The room owner can skip or delete a question, report it to us, and block its author in their room. After a report we may delete a question or answer and restrict or ban the violator’s account.</p>
+
+        <h3>“Add nearby”</h3>
+        <p>“Add nearby” works only when both people have this screen open near each other. A contact appears in “Mine” only if both users confirm the addition. You can decline: tap “Not them” or close the screen.</p>
 
         <h3>As-is service</h3>
         <p>WaitChat is provided free of charge, as is. We do not promise uninterrupted operation, that every file will be kept, or that there will be no errors.</p>
@@ -450,7 +504,7 @@
         <p>These terms are governed by the law of the Republic of Belarus. This does not deprive consumers in other countries (including Russia and the EU) of the protection given by mandatory rules of their country. We first try to resolve disputes by email.</p>
 
         <h3>Changes</h3>
-        <p>We may update this page. The current version is always at this address. After significant changes the app will ask you to accept the documents again. Current edition: 5, of 10 November 2026.</p>
+        <p>We may update this page. The current version is always at this address. After significant changes the app will ask you to accept the documents again. Current edition: 6, of 18 December 2026.</p>
       </div>
     </section>
 
@@ -478,13 +532,14 @@
         <h3>Что удаляется</h3>
         <ul>
           <li>аккаунт Firebase Authentication (логин и пароль больше не работают);</li>
-          <li>профиль: логин и запись в реестре логинов, ник, статус, знак зодиака, код, время активности, deviceId;</li>
+          <li>профиль: логин и запись в реестре логинов, ник, статус, код, время активности, deviceId;</li>
           <li>токен push-уведомлений;</li>
           <li>контакты, чёрный список, отметки о прочтении, прогресс условий;</li>
           <li>ваши переписки (чаты с сообщениями удаляются у обоих участников) и заметки;</li>
           <li>фото, видео и открытки, которые вы загрузили (Firebase Storage);</li>
           <li>ваши сообщения и заявки в вайб-зонах; вы удаляетесь из всех зон. Зона, которой вы владеете, переходит модератору (участнику зоны); если модератора нет, зона удаляется полностью вместе с сообщениями и файлами;</li>
-          <li>данные поиска собеседника и запросы на переписку;</li>
+          <li>данные поиска собеседника, анкета и фото анкеты, запросы на переписку;</li>
+          <li>ваша комната «Анонимок» со всеми вопросами, ответами и кодом (удаляется целиком); ваши вопросы в чужих комнатах «Анонимок» обезличиваются — связь с вашим аккаунтом удаляется;</li>
           <li>служебные счётчики ограничений (поиски, запросы на переписку, смены кода, просьбы открыть сообщение).</li>
         </ul>
 
@@ -524,13 +579,14 @@
         <h3>What is deleted</h3>
         <ul>
           <li>the Firebase Authentication account (login and password stop working);</li>
-          <li>the profile: login and login-registry entry, nickname, status, zodiac sign, add-code, activity time, deviceId;</li>
+          <li>the profile: login and login-registry entry, nickname, status, add-code, activity time, deviceId;</li>
           <li>the push notification token;</li>
           <li>contacts, block list, read markers, condition progress;</li>
           <li>your chats (chats with their messages are deleted for both participants) and notes;</li>
           <li>photos, videos and postcards you uploaded (Firebase Storage);</li>
           <li>your vibe zone messages and join requests; you are removed from all zones. A zone you own passes to a moderator (who is a zone member); if there is none, the zone is deleted entirely with its messages and files;</li>
-          <li>partner search data and chat requests;</li>
+          <li>partner search data, your search profile and profile photo, and chat requests;</li>
+          <li>your “Anon Q&amp;A” room with all questions, answers and its code (deleted entirely); your questions in other people’s “Anon Q&amp;A” rooms are anonymized — the link to your account is removed;</li>
           <li>technical rate-limit counters (searches, chat requests, code changes, unlock requests).</li>
         </ul>
 
